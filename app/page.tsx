@@ -4,8 +4,6 @@ import { buildWhatsappLink } from "@/lib/whatsapp";
 import { formatUSD } from "@/lib/pricing";
 import { ArrowUpRightIcon, ArrowDownIcon, ArrowUpIcon, ArrowRightIcon, CheckIcon, ChinaFlagIcon, VenezuelaFlagIcon, WhatsAppIcon } from "@/components/icons";
 
-const quickQuoteLink = buildWhatsappLink("Hola, quiero cotizar un envío con Amigo Cargo.");
-const heroQuoteLink = buildWhatsappLink("Hola Amigo Cargo, quiero solicitar una cotización para importar desde China.");
 const advisorLink = buildWhatsappLink("Hola, quiero hablar con un asesor de Amigo Cargo sobre cómo importar desde China.");
 
 const services = [
@@ -93,7 +91,7 @@ export default async function Home() {
     <header className="site-header">
       <a className="brand" href="#inicio" aria-label="Amigo Cargo, inicio"><img src="/logo-amigo-cargo.svg" alt="Amigo Cargo" className="brand-logo" /></a>
       <nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#calculadora">Calculadora</a><a href="#proceso">Cómo funciona</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a></nav>
-      <a className="button button-small" href={quickQuoteLink} target="_blank" rel="noreferrer">Cotizar envío <span><WhatsAppIcon /></span></a>
+      <a className="button button-small" href="/cotizar">Cotizar envío <span><ArrowRightIcon /></span></a>
     </header>
     <section className="hero" id="inicio">
       <div className="hero-copy">
@@ -105,7 +103,7 @@ export default async function Home() {
         <p className="eyebrow"><span /> Logística China — Venezuela</p>
         <h1>Importa desde China con respaldo en cada paso.</h1>
         <p className="lead">Envíos marítimos, bodega en China y acompañamiento para que compres, verifiques y recibas tu mercancía con mayor tranquilidad.</p>
-        <div className="hero-actions"><a className="button" href={heroQuoteLink} target="_blank" rel="noreferrer">Solicitar cotización <span><WhatsAppIcon /></span></a><a className="text-link" href="#proceso">Conoce el proceso <span><ArrowDownIcon /></span></a></div>
+        <div className="hero-actions"><a className="button" href="/cotizar">Solicitar cotización <span><ArrowRightIcon /></span></a><a className="text-link" href="#proceso">Conoce el proceso <span><ArrowDownIcon /></span></a></div>
         <div className="hero-proof"><div><strong>~60 días</strong><span>Tiempo estimado*</span></div><div><strong>0 mínimos</strong><span>Compra sin monto mínimo</span></div><div><strong>Gratis</strong><span>Consolidación de carga</span></div></div>
       </div>
       <div className="hero-visual"><img src="/images/amigo-cargo-hero.png" alt="Contenedores preparados para transporte marítimo internacional" /><div className="route-card"><span className="route-dot" /><div><small>RUTA PRINCIPAL</small><strong>China <b><ArrowRightIcon /></b> Venezuela</strong></div></div></div>

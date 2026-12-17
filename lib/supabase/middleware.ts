@@ -51,7 +51,8 @@ export async function updateSession(request: NextRequest) {
     .map((h) => h.trim())
     .filter(Boolean);
 
-  if (adminHosts.length > 0) {
+  // Allow authenticated admin routes on Vercel Preview only; production host restrictions remain unchanged.
+  if (adminHosts.length > 0 && process.env.VERCEL_ENV !== "preview") {
     const hostname = (request.headers.get("host") || "").split(":")[0];
     const isAdminHost = adminHosts.includes(hostname);
 
